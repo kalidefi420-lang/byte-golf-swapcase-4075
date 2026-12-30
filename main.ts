@@ -1,0 +1,1 @@
+import s from"fs";s.readdirSync("/input").map(x=>s.writeFileSync("/output/"+x.replace("in","out"),(s.readFileSync("/input/"+x)+"").replace(/[a-z]/gi,c=>String.fromCharCode(c.charCodeAt()^32))))
